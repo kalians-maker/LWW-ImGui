@@ -63,8 +63,7 @@
   jni/include/ImGui/AndroidImgui.h \
   jni/include/Android_touch/TouchHelperA.h \
   jni/include/Android_touch/VectorStruct.h jni/include/ImGui/my_imgui.h \
-  jni/include/ImGui/My_font/zh_Font.h \
-  jni/include/ImGui/My_font/Emoji_font.h
+  jni/include/ImGui/My_font/zh_Font.h
 
 jni/include/Android_draw/draw.h:
 
@@ -199,5 +198,3 @@ jni/include/Android_touch/VectorStruct.h:
 jni/include/ImGui/my_imgui.h:
 
 jni/include/ImGui/My_font/zh_Font.h:
-
-jni/include/ImGui/My_font/Emoji_font.h:

@@ -1,6 +1,5 @@
 #include "draw.h"
 #include "My_font/zh_Font.h"
-#include "My_font/Emoji_font.h"
 int abs_ScreenX = 0, abs_ScreenY = 0;
 bool permeate_record = false;//如果为true则为录制穿透已开启标志
 bool permeate_record_ini = false;//录制穿透关开布尔变量
@@ -21,7 +20,7 @@ bool M_Android_LoadFont(float SizePixels) {
     config.SizePixels = SizePixels;
     config.OversampleH = 1;
     ::zh_font = io.Fonts->AddFontFromMemoryTTF((void *)OPPOSans_H, OPPOSans_H_size, 0.0f, &config, io.Fonts->GetGlyphRangesChineseFull());   
-    ::zh_font1 = io.Fonts->AddFontFromMemoryTTF((void *)font_data, font_size, 0.0f, &config, io.Fonts->GetGlyphRangesChineseFull());
+  
     io.Fonts->AddFontDefault();
     return zh_font != nullptr;
 }
@@ -95,12 +94,8 @@ void Layout_tick_UI(bool *main_thread_flag) {
         
 
         ImGui::Text("FPS: %.1f", ImGui::GetIO().Framerate);// 显示FPS信息
-        if (::zh_font1) ImGui::PushFont(::zh_font1);
-        ImGui::Text("😁😂😃😄看过打开公积金高低贵贱个几个哥几个姐倒挂金钩监管机构根据绘制");
-        if (::zh_font1) ImGui::PopFont(); // 记得立刻 Pop 出来，恢复常规字体
-        ImGui::Text("xykdykdddtkdtkdykdrupohvncxbcnj ");
-        ImGui::Text("HDHDHDUUFIUDJDJIRUUDJFJ ");
-        ImGui::Text("54642131223564979090907665 ");
+         
+        ImGui::Text("这是一个文字 ");
         
         
 
